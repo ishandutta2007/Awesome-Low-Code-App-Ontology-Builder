@@ -71,7 +71,7 @@ Sorted by company size (market cap / valuation / revenue, descending).
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending).
+Sorted by GitHub Stars_Count (descending).
 
 - **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub Repo stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Airtable alternative transforming SQL databases into collaborative relational tables, forms, Kanban views, and REST/GraphQL APIs.
